@@ -1,0 +1,37 @@
+# Web Framework
+fastapi
+uvicorn[standard]
+
+# LangChain and Ecosystem
+langchain
+langchain-community
+langchain-core
+langchain-groq
+
+# Vector Stores
+chromadb
+
+# Embeddings
+sentence-transformers
+
+# PDF parsing
+PyMuPDF  # backend for PyPDFLoader via langchain-community
+pypdf
+
+# Environment Variables
+python-dotenv
+
+# Typing and Utilities
+pydantic
+requests
+
+# Logging
+loguru
+
+# File Uploads
+aiofiles
+
+# For handling form data and file uploads in FastAPI
+python-multipart
+
+
